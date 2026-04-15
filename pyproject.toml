@@ -1,0 +1,26 @@
+[project]
+name = "frankenstein"
+version = "0.1.0"
+description = "Frank-Inspired Evaluation of LLMs on multi-hop QA over tabular data"
+readme = "README.md"
+requires-python = ">=3.12"
+authors = [
+    {name = "Nick Ferguson", email = "nick.ferguson@ed.ac.uk"},
+]
+dependencies = [
+    "beautifulsoup4",
+    "ipykernel",
+    "litellm>=1.69.3",
+    "matplotlib>=3.10.3",
+    "nbformat>=5.10.4",
+    "ndex2>=3.11.0",
+    "networkx>=3.5",
+    "openai",
+    "pandas",
+    "plotly>=6.3.0",
+    "rich",
+    "vllm ; sys_platform == 'linux'",
+]
+
+[tool.setuptools.packages.find]
+include = ["frankenstein*"]
